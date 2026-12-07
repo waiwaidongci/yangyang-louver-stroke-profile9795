@@ -1,0 +1,59 @@
+{
+  "incumbent_tree_id": "T-APPROVED",
+  "selected_tree_id": "T-LEARN-AVG",
+  "switched": true,
+  "rule": "Pareto 改进：省一项且不增加另一项；多棵合规时按(平均次数,最慢次数,树ID)",
+  "comparisons": [
+    {
+      "tree_id": "T-RUSH",
+      "name": "突击树·高频优先全链",
+      "avg": 2.117647,
+      "worst": 12,
+      "vs_incumbent": {
+        "avg_delta": -1.952941,
+        "worst_delta": 5,
+        "saves_avg": true,
+        "saves_worst": false,
+        "avg_not_increased": true,
+        "worst_not_increased": false
+      },
+      "eligible": false,
+      "eligibility_reason": "平均下降但最坏次数增加"
+    },
+    {
+      "tree_id": "T-LEARN-AVG",
+      "name": "新学判别树·频数加权最优",
+      "avg": 1.223529,
+      "worst": 2,
+      "vs_incumbent": {
+        "avg_delta": -2.847059,
+        "worst_delta": -5,
+        "saves_avg": true,
+        "saves_worst": true,
+        "avg_not_increased": true,
+        "worst_not_increased": true
+      },
+      "eligible": true,
+      "eligibility_reason": "两项均严格改善"
+    },
+    {
+      "tree_id": "T-LEARN-WORST",
+      "name": "新学判别树·最慢台最优",
+      "avg": 1.929412,
+      "worst": 2,
+      "vs_incumbent": {
+        "avg_delta": -2.141176,
+        "worst_delta": -5,
+        "saves_avg": true,
+        "saves_worst": true,
+        "avg_not_increased": true,
+        "worst_not_increased": true
+      },
+      "eligible": true,
+      "eligibility_reason": "两项均严格改善"
+    }
+  ],
+  "pareto_frontier": [
+    "T-LEARN-AVG"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "db": "/workspace/artifacts/workshop_race.db",
+  "errors": [],
+  "event_linearization": [
+    {
+      "seq": 1,
+      "kind": "switch",
+      "order_id": null,
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "SW-T-LEARN-AVG@1"
+    },
+    {
+      "seq": 2,
+      "kind": "accept",
+      "order_id": "RACE-06",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-06@2"
+    },
+    {
+      "seq": 3,
+      "kind": "accept",
+      "order_id": "RACE-04",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-04@3"
+    },
+    {
+      "seq": 4,
+      "kind": "accept",
+      "order_id": "RACE-01",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-01@4"
+    },
+    {
+      "seq": 5,
+      "kind": "accept",
+      "order_id": "RACE-05",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-05@5"
+    },
+    {
+      "seq": 6,
+      "kind": "accept",
+      "order_id": "RACE-03",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-03@6"
+    },
+    {
+      "seq": 7,
+      "kind": "accept",
+      "order_id": "RACE-00",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-00@7"
+    },
+    {
+      "seq": 8,
+      "kind": "accept",
+      "order_id": "RACE-07",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-07@8"
+    },
+    {
+      "seq": 9,
+      "kind": "accept",
+      "order_id": "RACE-02",
+      "tree_id": "T-LEARN-AVG",
+      "receipt": "ACK-RACE-02@9"
+    }
+  ],
+  "seq_contiguous": true,
+  "accept_count": 8,
+  "switch_count": 1,
+  "receipts": [
+    {
+      "receipt": "ACK-RACE-06@2",
+      "order_id": "RACE-06",
+      "seq": 2,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    },
+    {
+      "receipt": "ACK-RACE-04@3",
+      "order_id": "RACE-04",
+      "seq": 3,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    },
+    {
+      "receipt": "ACK-RACE-01@4",
+      "order_id": "RACE-01",
+      "seq": 4,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    },
+    {
+      "receipt": "ACK-RACE-05@5",
+      "order_id": "RACE-05",
+      "seq": 5,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    },
+    {
+      "receipt": "ACK-RACE-03@6",
+      "order_id": "RACE-03",
+      "seq": 6,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    },
+    {
+      "receipt": "ACK-RACE-00@7",
+      "order_id": "RACE-00",
+      "seq": 7,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    },
+    {
+      "receipt": "ACK-RACE-07@8",
+      "order_id": "RACE-07",
+      "seq": 8,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    },
+    {
+      "receipt": "ACK-RACE-02@9",
+      "order_id": "RACE-02",
+      "seq": 9,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    }
+  ]
+}

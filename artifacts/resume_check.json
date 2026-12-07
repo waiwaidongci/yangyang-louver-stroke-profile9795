@@ -1,0 +1,196 @@
+{
+  "dispatch_sequence_identical": true,
+  "crash_dispatch_sequence": [
+    [
+      "O-101",
+      0
+    ],
+    [
+      "O-102",
+      10
+    ],
+    [
+      "O-101",
+      10
+    ],
+    [
+      "O-102",
+      0
+    ],
+    [
+      "O-103",
+      10
+    ],
+    [
+      "O-104",
+      10
+    ],
+    [
+      "O-104",
+      0
+    ],
+    [
+      "O-105",
+      10
+    ]
+  ],
+  "reference_dispatch_sequence": [
+    [
+      "O-101",
+      0
+    ],
+    [
+      "O-102",
+      10
+    ],
+    [
+      "O-101",
+      10
+    ],
+    [
+      "O-102",
+      0
+    ],
+    [
+      "O-103",
+      10
+    ],
+    [
+      "O-104",
+      10
+    ],
+    [
+      "O-104",
+      0
+    ],
+    [
+      "O-105",
+      10
+    ]
+  ],
+  "final_orders_identical": true,
+  "crash_final_orders": {
+    "O-101": {
+      "rig": "RIG-2",
+      "unit": "U-101",
+      "state": "concluded",
+      "verdict": "diagnosed",
+      "reason": "single_fault_remaining",
+      "fault": "F2",
+      "steps": 2,
+      "accepted_seq": 1,
+      "tree_at_accept": "T-APPROVED"
+    },
+    "O-102": {
+      "rig": "RIG-1",
+      "unit": "U-102",
+      "state": "concluded",
+      "verdict": "diagnosed",
+      "reason": "single_fault_remaining",
+      "fault": "F4",
+      "steps": 2,
+      "accepted_seq": 3,
+      "tree_at_accept": "T-LEARN-AVG"
+    },
+    "O-103": {
+      "rig": "RIG-3",
+      "unit": "U-103",
+      "state": "teardown",
+      "verdict": "teardown",
+      "reason": "no_matching_sample",
+      "fault": null,
+      "steps": 1,
+      "accepted_seq": 4,
+      "tree_at_accept": "T-LEARN-AVG"
+    },
+    "O-104": {
+      "rig": "RIG-3",
+      "unit": "U-104",
+      "state": "teardown",
+      "verdict": "teardown",
+      "reason": "remaining_frames_inseparable",
+      "fault": null,
+      "steps": 2,
+      "accepted_seq": 5,
+      "tree_at_accept": "T-LEARN-AVG"
+    },
+    "O-105": {
+      "rig": "RIG-2",
+      "unit": "U-105",
+      "state": "concluded",
+      "verdict": "diagnosed",
+      "reason": "single_fault_remaining",
+      "fault": "F5",
+      "steps": 1,
+      "accepted_seq": 6,
+      "tree_at_accept": "T-LEARN-AVG"
+    }
+  },
+  "reference_final_orders": {
+    "O-101": {
+      "rig": "RIG-2",
+      "unit": "U-101",
+      "state": "concluded",
+      "verdict": "diagnosed",
+      "reason": "single_fault_remaining",
+      "fault": "F2",
+      "steps": 2,
+      "accepted_seq": 1,
+      "tree_at_accept": "T-APPROVED"
+    },
+    "O-102": {
+      "rig": "RIG-1",
+      "unit": "U-102",
+      "state": "concluded",
+      "verdict": "diagnosed",
+      "reason": "single_fault_remaining",
+      "fault": "F4",
+      "steps": 2,
+      "accepted_seq": 3,
+      "tree_at_accept": "T-LEARN-AVG"
+    },
+    "O-103": {
+      "rig": "RIG-3",
+      "unit": "U-103",
+      "state": "teardown",
+      "verdict": "teardown",
+      "reason": "no_matching_sample",
+      "fault": null,
+      "steps": 1,
+      "accepted_seq": 4,
+      "tree_at_accept": "T-LEARN-AVG"
+    },
+    "O-104": {
+      "rig": "RIG-3",
+      "unit": "U-104",
+      "state": "teardown",
+      "verdict": "teardown",
+      "reason": "remaining_frames_inseparable",
+      "fault": null,
+      "steps": 2,
+      "accepted_seq": 5,
+      "tree_at_accept": "T-LEARN-AVG"
+    },
+    "O-105": {
+      "rig": "RIG-2",
+      "unit": "U-105",
+      "state": "concluded",
+      "verdict": "diagnosed",
+      "reason": "single_fault_remaining",
+      "fault": "F5",
+      "steps": 1,
+      "accepted_seq": 6,
+      "tree_at_accept": "T-LEARN-AVG"
+    }
+  },
+  "accept_retry_duplicate": true,
+  "resumed_orders": [
+    "O-101",
+    "O-102",
+    "O-103",
+    "O-104",
+    "O-105"
+  ],
+  "no_duplicate_orders": true,
+  "frame_task_unique": true
+}

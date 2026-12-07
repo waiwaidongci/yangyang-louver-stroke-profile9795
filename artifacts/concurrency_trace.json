@@ -1,0 +1,476 @@
+[
+  {
+    "kind": "accept",
+    "receipt": {
+      "receipt": "ACK-O-101@1",
+      "order_id": "O-101",
+      "seq": 1,
+      "tree_at_accept": "T-APPROVED",
+      "duplicate": false,
+      "state": "accepted"
+    }
+  },
+  {
+    "kind": "advance_pre_switch",
+    "order_id": "O-101",
+    "outcome": {
+      "status": "measured",
+      "order_id": "O-101",
+      "frame": 0,
+      "angle_deg": 2,
+      "steps": 1,
+      "new_dispatch": true,
+      "read_back": false,
+      "survivors": [
+        "S-F1-a",
+        "S-F1-b",
+        "S-F1-c",
+        "S-F2-a",
+        "S-F2-b",
+        "S-F2-c",
+        "S-F3-a",
+        "S-F3-b",
+        "S-F4-a",
+        "S-F4-b",
+        "S-F4-c",
+        "S-F5-a",
+        "S-F5-b",
+        "S-F6-nominal",
+        "S-F7-counter"
+      ],
+      "labels": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "tree_id": "T-APPROVED"
+    }
+  },
+  {
+    "kind": "switch",
+    "receipt": {
+      "receipt": "SW-T-LEARN-AVG@2",
+      "seq": 2,
+      "tree_id": "T-LEARN-AVG",
+      "effective": true,
+      "at": "2026-12-07T07:37:30+00:00"
+    }
+  },
+  {
+    "kind": "accept",
+    "receipt": {
+      "receipt": "ACK-O-102@3",
+      "order_id": "O-102",
+      "seq": 3,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    }
+  },
+  {
+    "kind": "accept",
+    "receipt": {
+      "receipt": "ACK-O-103@4",
+      "order_id": "O-103",
+      "seq": 4,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    }
+  },
+  {
+    "kind": "accept",
+    "receipt": {
+      "receipt": "ACK-O-104@5",
+      "order_id": "O-104",
+      "seq": 5,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    }
+  },
+  {
+    "kind": "accept",
+    "receipt": {
+      "receipt": "ACK-O-105@6",
+      "order_id": "O-105",
+      "seq": 6,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": false,
+      "state": "accepted"
+    }
+  },
+  {
+    "kind": "advance_mid_phase",
+    "order_id": "O-102",
+    "outcome": {
+      "status": "measured",
+      "order_id": "O-102",
+      "frame": 10,
+      "angle_deg": 69,
+      "steps": 1,
+      "new_dispatch": true,
+      "read_back": false,
+      "survivors": [
+        "S-F1-a",
+        "S-F1-b",
+        "S-F1-c",
+        "S-F2-a",
+        "S-F2-b",
+        "S-F2-c",
+        "S-F3-a",
+        "S-F3-b",
+        "S-F4-a",
+        "S-F4-b",
+        "S-F4-c",
+        "S-F5-a",
+        "S-F5-b",
+        "S-F6-nominal",
+        "S-F7-counter"
+      ],
+      "labels": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "tree_id": "T-LEARN-AVG"
+    }
+  },
+  {
+    "kind": "simulated_crash",
+    "order_id": "O-102",
+    "completed_steps": 1,
+    "state_before_resume": {
+      "order_id": "O-102",
+      "rig": "RIG-1",
+      "unit_key": "U-102",
+      "accepted_seq": 3,
+      "state": "measuring",
+      "tree_at_accept": "T-LEARN-AVG",
+      "verdict": null,
+      "reason": null,
+      "fault": null,
+      "steps": 0,
+      "created_at": "2026-12-07T07:37:30+00:00",
+      "updated_at": "2026-12-07T07:37:30+00:00"
+    }
+  },
+  {
+    "kind": "accept_retry_after_resume",
+    "receipt": {
+      "receipt": "ACK-O-102",
+      "order_id": "O-102",
+      "seq": 3,
+      "tree_at_accept": "T-LEARN-AVG",
+      "duplicate": true,
+      "state": "measuring"
+    }
+  },
+  {
+    "kind": "resume_run_order",
+    "order_id": "O-101",
+    "outcomes": [
+      {
+        "status": "measured",
+        "order_id": "O-101",
+        "frame": 10,
+        "angle_deg": 68,
+        "steps": 2,
+        "new_dispatch": true,
+        "read_back": false,
+        "survivors": [
+          "S-F1-a",
+          "S-F1-b",
+          "S-F2-a",
+          "S-F2-b",
+          "S-F3-a",
+          "S-F3-b",
+          "S-F5-a",
+          "S-F5-b",
+          "S-F6-nominal",
+          "S-F7-counter"
+        ],
+        "labels": [
+          "F1",
+          "F2",
+          "F3",
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "tree_id": "T-LEARN-AVG"
+      },
+      {
+        "status": "concluded",
+        "order_id": "O-101",
+        "verdict": "diagnosed",
+        "reason": "single_fault_remaining",
+        "fault": "F2",
+        "steps": 2,
+        "readings": {
+          "0": 2,
+          "10": 68
+        },
+        "survivors": [
+          "S-F2-a",
+          "S-F2-b"
+        ],
+        "labels": [
+          "F2"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "resume_run_order",
+    "order_id": "O-102",
+    "outcomes": [
+      {
+        "status": "measured",
+        "order_id": "O-102",
+        "frame": 0,
+        "angle_deg": 3,
+        "steps": 2,
+        "new_dispatch": true,
+        "read_back": false,
+        "survivors": [
+          "S-F4-a",
+          "S-F4-c",
+          "S-F6-nominal",
+          "S-F7-counter"
+        ],
+        "labels": [
+          "F4",
+          "F6",
+          "F7"
+        ],
+        "tree_id": "T-LEARN-AVG"
+      },
+      {
+        "status": "concluded",
+        "order_id": "O-102",
+        "verdict": "diagnosed",
+        "reason": "single_fault_remaining",
+        "fault": "F4",
+        "steps": 2,
+        "readings": {
+          "0": 3,
+          "10": 69
+        },
+        "survivors": [
+          "S-F4-a",
+          "S-F4-c"
+        ],
+        "labels": [
+          "F4"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "resume_run_order",
+    "order_id": "O-103",
+    "outcomes": [
+      {
+        "status": "measured",
+        "order_id": "O-103",
+        "frame": 10,
+        "angle_deg": 0,
+        "steps": 1,
+        "new_dispatch": true,
+        "read_back": false,
+        "survivors": [
+          "S-F1-a",
+          "S-F1-b",
+          "S-F1-c",
+          "S-F2-a",
+          "S-F2-b",
+          "S-F2-c",
+          "S-F3-a",
+          "S-F3-b",
+          "S-F4-a",
+          "S-F4-b",
+          "S-F4-c",
+          "S-F5-a",
+          "S-F5-b",
+          "S-F6-nominal",
+          "S-F7-counter"
+        ],
+        "labels": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "tree_id": "T-LEARN-AVG"
+      },
+      {
+        "status": "teardown",
+        "order_id": "O-103",
+        "verdict": "teardown",
+        "reason": "no_matching_sample",
+        "fault": null,
+        "steps": 1,
+        "readings": {
+          "10": 0
+        },
+        "survivors": [],
+        "labels": []
+      }
+    ]
+  },
+  {
+    "kind": "resume_run_order",
+    "order_id": "O-104",
+    "outcomes": [
+      {
+        "status": "measured",
+        "order_id": "O-104",
+        "frame": 10,
+        "angle_deg": 69,
+        "steps": 1,
+        "new_dispatch": true,
+        "read_back": false,
+        "survivors": [
+          "S-F1-a",
+          "S-F1-b",
+          "S-F1-c",
+          "S-F2-a",
+          "S-F2-b",
+          "S-F2-c",
+          "S-F3-a",
+          "S-F3-b",
+          "S-F4-a",
+          "S-F4-b",
+          "S-F4-c",
+          "S-F5-a",
+          "S-F5-b",
+          "S-F6-nominal",
+          "S-F7-counter"
+        ],
+        "labels": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "tree_id": "T-LEARN-AVG"
+      },
+      {
+        "status": "measured",
+        "order_id": "O-104",
+        "frame": 0,
+        "angle_deg": 2,
+        "steps": 2,
+        "new_dispatch": true,
+        "read_back": false,
+        "survivors": [
+          "S-F4-a",
+          "S-F4-c",
+          "S-F6-nominal",
+          "S-F7-counter"
+        ],
+        "labels": [
+          "F4",
+          "F6",
+          "F7"
+        ],
+        "tree_id": "T-LEARN-AVG"
+      },
+      {
+        "status": "teardown",
+        "order_id": "O-104",
+        "verdict": "teardown",
+        "reason": "remaining_frames_inseparable",
+        "fault": null,
+        "steps": 2,
+        "readings": {
+          "0": 2,
+          "10": 69
+        },
+        "survivors": [
+          "S-F6-nominal",
+          "S-F7-counter"
+        ],
+        "labels": [
+          "F6",
+          "F7"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "resume_run_order",
+    "order_id": "O-105",
+    "outcomes": [
+      {
+        "status": "measured",
+        "order_id": "O-105",
+        "frame": 10,
+        "angle_deg": 74,
+        "steps": 1,
+        "new_dispatch": true,
+        "read_back": false,
+        "survivors": [
+          "S-F1-a",
+          "S-F1-b",
+          "S-F1-c",
+          "S-F2-a",
+          "S-F2-b",
+          "S-F2-c",
+          "S-F3-a",
+          "S-F3-b",
+          "S-F4-a",
+          "S-F4-b",
+          "S-F4-c",
+          "S-F5-a",
+          "S-F5-b",
+          "S-F6-nominal",
+          "S-F7-counter"
+        ],
+        "labels": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "tree_id": "T-LEARN-AVG"
+      },
+      {
+        "status": "concluded",
+        "order_id": "O-105",
+        "verdict": "diagnosed",
+        "reason": "single_fault_remaining",
+        "fault": "F5",
+        "steps": 1,
+        "readings": {
+          "10": 74
+        },
+        "survivors": [
+          "S-F5-a",
+          "S-F5-b"
+        ],
+        "labels": [
+          "F5"
+        ]
+      }
+    ]
+  }
+]
